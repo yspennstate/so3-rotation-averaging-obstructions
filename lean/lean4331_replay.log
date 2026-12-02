@@ -1,0 +1,95 @@
+date_utc: 2026-12-01T23:35:42Z
+host: Linux 6.8.0-138-generic x86_64
+lean: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib: olean cache at /dev/shm/mathlib_oleans (no lake-manifest.json present; Mathlib commit not recorded)
+
+=== SO3_Continuous_UniversalTraceObstruction.lean  sha256 df09618af2aff11c07ce25573003b422300ce2ab087a85f5321ac938a03318c8  declared theorems: 12
+'SO3ContinuousTraceObstruction.weyl_character_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3ContinuousTraceObstruction.universal_L2_floor_one_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3ContinuousTraceObstruction.universal_L2_kills_all_k_ge_162' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.universal_L3_floor_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3ContinuousTraceObstruction.universal_L3_kills_all_k_ge_100' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.higher_spins_ge_4_strictly_dominated_at_cstar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.angle_60deg_kills_all_k_ge_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3ContinuousTraceObstruction.angle_90deg_and_halfturns_kill_all_k_ge_18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.angle_120deg_spin1_vanishes_spin2_kills_all_k_ge_50' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.angle_72deg_and_108deg_cutoffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.k2_continuous_tetrahedral_spin1_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousTraceObstruction.variable_angle_haar_equidistribution_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+--- exit code 0; sorryAx mentions: 0; warnings: 0; errors: 0; 'depends on axioms' lines: 12
+
+=== SO3_Continuous_AxisIsotropyObstruction.lean  sha256 4276f2fc0bebb1dde23486379e59e32ed6ded434a0ae508c16a90f3db2cbdeb2  declared theorems: 14
+'SO3AxisIsotropy.linear_cancellation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.universal_axis_anisotropy_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.coplanar_axes_universal_one_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.coplanar_axes_kills_all_k_ge_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.coaxial_axes_zero_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.magic_angle_vanishing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.polar_cap_monotone_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.equatorial_belt_monotone_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.polar_cap_45deg_kills_all_k_ge_50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.polar_cap_30deg_kills_all_k_ge_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.equatorial_belt_s_le_1_12_kills_all_k_ge_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.ramanujan_axis_moment_pinching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.sharp_weighted_frame_isotropy_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3AxisIsotropy.master_continuous_variable_angle_synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- exit code 0; sorryAx mentions: 0; warnings: 0; errors: 0; 'depends on axioms' lines: 14
+
+=== SO3_Continuous_Spin2_QuadrupoleObstruction.lean  sha256 77668df876fafbc02568ba794f14b3ddea41ae7e52f19c5f5f6093c52a007576  declared theorems: 14
+'SO3ContinuousSpin2Quadrupole.spin2_quadrupole_trace_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.spin2_zonal_legendre_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SO3ContinuousSpin2Quadrupole.universal_displacement_variance_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.universal_haar_variance_pinching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.constant_displacement_spin2_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.constant_displacement_spin3_sharp_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.constant_displacement_spin3_exact_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.constant_displacement_kills_k_ge_14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.coplanar_equal_angle_spin2_half_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.coplanar_equal_angle_kills_k_ge_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.coplanar_variable_angle_variance_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.coplanar_ramanujan_angle_spread_necessity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.coplanar_rational_witness_saturates_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SO3ContinuousSpin2Quadrupole.magic_cone_variance_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- exit code 0; sorryAx mentions: 0; warnings: 0; errors: 0; 'depends on axioms' lines: 14
+
+workdir /tmp/so3_replay_629 removed

@@ -1,0 +1,42 @@
+== Theorem 3.1 (equal-angle trace obstruction)
+chi_1, chi_2, chi_3 as polynomials in c: [2*c + 1, 4*c**2 + 2*c - 1, 8*c**3 + 4*c**2 - 4*c - 1]
+derivative of the cubic: (6*c + 1)**2
+c0 = -0.71184439, delta0 = 0.14122959, in (0.141226, 0.141234): True
+delta0 > 141229/1000000: True
+chi_2(c0) = -0.39679905605975496 ; |chi_2(c0)|/5 = 0.07935981121195099
+ell >= 4 envelope at c0: sqrt(2/(1-c0))/9 = 0.12009926431081697
+1/9 floor cutoff: 162 (paper: 162)
+delta_rat cutoff: 100 (paper: 100)
+rho_99, rho_100: 0.14177443280422422 0.14106735979665885
+-chi_2(-0.618)/5 = 0.1416608
+== Corollary 3.3 (equal-angle cutoffs at classical angles)
+theta=pi/3: floor 2/3 = 0.666667, cutoff 4 (paper: 4)
+theta=2pi/5: floor 1/6 + sqrt(5)/6 = 0.539345, cutoff 7 (paper: 7)
+theta=pi/2: floor 1/3 = 0.333333, cutoff 18 (paper: 18)
+theta=pi: floor 1/3 = 0.333333, cutoff 18 (paper: 18)
+theta=3pi/5: floor -1/5 + sqrt(5)/5 = 0.247214, cutoff 33 (paper: 33)
+theta=2pi/3: floor 1/5 = 0.200000, cutoff 50 (paper: 50)
+== Corollary 4.3 (variable-angle cone and belt cutoffs)
+coplanar: floor 1/3, cutoff 18 (paper: 18)
+pi/6 cone: floor 5/9, cutoff 6 (paper: 6)
+pi/4 cone: floor 1/5, cutoff 50 (paper: 50)
+belt s<=1/12: floor 9/35, cutoff 30 (paper: 30)
+isotropy floor attained at cbar = -(1+s)/(3-s):
+  s=0: max(|q_e|,|q_perp|) = 1/3, floor |3s-1|/(3-s) = 0.3333333333333333
+  s=1/10: max(|q_e|,|q_perp|) = 7/29, floor |3s-1|/(3-s) = 7/29
+  s=1/3: max(|q_e|,|q_perp|) = 0, floor |3s-1|/(3-s) = 0
+  s=3/5: max(|q_e|,|q_perp|) = 1/3, floor |3s-1|/(3-s) = 1/3
+  s=1: max(|q_e|,|q_perp|) = 1, floor |3s-1|/(3-s) = 1.0
+== Theorem 5.3 (single-cone Legendre obstruction)
+-P2(x0) - delta_cone = 0 ; -P3(x0) - delta_cone = 0
+P4(x0) = -41/250 + 13*sqrt(6)/125 = 0.09074693324945052
+min over [-1,1] of max |P1..P3|: 0.3739388 at x = -0.289898; delta_cone = 0.3739388
+Bernstein bound at ell = 5: 0.36474221359342185
+single-cone cutoff: 14 (paper: 14)
+== Theorem 5.4 (coplanar variance barrier)
+  v=0.0000: min over x of the three spectral values 0.500000, formula 0.500000
+  v=0.0500: min over x of the three spectral values 0.465892, formula 0.465891
+  v=0.1000: min over x of the three spectral values 0.430075, formula 0.430074
+  v=0.1500: min over x of the three spectral values 0.392262, formula 0.392262
+  v=0.2222: min over x of the three spectral values 0.333335, formula 0.333333
+equal-angle coplanar cutoff (floor 1/2): 8 (paper: 8)
