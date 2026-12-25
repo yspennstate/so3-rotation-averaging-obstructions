@@ -1,5 +1,7 @@
 # Universal spectral obstructions and quadrupole variance barriers for rotation averaging operators on SO(3)
 
+Zenodo: [doi:10.5281/zenodo.25627186](https://doi.org/10.5281/zenodo.25627186) (all versions).
+
 Yitzchak Shmalo
 
 The paper proves operator-norm lower bounds for symmetric averages of finitely many
