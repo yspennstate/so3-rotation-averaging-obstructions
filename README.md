@@ -15,7 +15,7 @@ tuples from k = 8.
 
 ## Contents
 
-- `paper/so3_quadrupole.tex`, `paper/so3_quadrupole.pdf`: the paper (15 pages).
+- `paper/so3_quadrupole.tex`, [`paper/so3_quadrupole.pdf`](paper/so3_quadrupole.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.25627187)): the paper (15 pages).
 - `paper/make_so3_figures.py`: draws the two figures into `paper/` (numpy, scipy, matplotlib).
 - `lean/`: three Lean 4 modules (Lean 4.33.1 with Mathlib) proving the scalar inequalities
   used in Theorems 3.1-5.4, and `lean4331_replay.log`, the compiler output with
